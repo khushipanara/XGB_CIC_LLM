@@ -1,0 +1,367 @@
+|--- fwd_pkts_payload_min <= 119.50
+|   |--- fwd_pkts_payload_avg <= 11.05
+|   |   |--- service <= 4.50
+|   |   |   |--- fwd_header_size_tot <= 12.00
+|   |   |   |   |--- flow_pkts_payload_avg <= 7.50
+|   |   |   |   |   |--- id_orig_p <= 25105.50
+|   |   |   |   |   |   |--- bwd_pkts_tot <= 0.50
+|   |   |   |   |   |   |   |--- id_orig_p <= 66.50
+|   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- id_orig_p >  66.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |--- bwd_pkts_tot >  0.50
+|   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |--- id_orig_p >  25105.50
+|   |   |   |   |   |   |--- fwd_header_size_tot <= 4.00
+|   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |--- fwd_header_size_tot >  4.00
+|   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |--- flow_pkts_payload_avg >  7.50
+|   |   |   |   |   |--- flow_pkts_payload_tot <= 456.00
+|   |   |   |   |   |   |--- flow_iat_avg <= 77.01
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_min <= 9.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_min >  9.50
+|   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |--- flow_iat_avg >  77.01
+|   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |--- flow_pkts_payload_tot >  456.00
+|   |   |   |   |   |   |--- bwd_iat_tot <= 6343.96
+|   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |--- bwd_iat_tot >  6343.96
+|   |   |   |   |   |   |   |--- flow_iat_tot <= 121068.47
+|   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |--- flow_iat_tot >  121068.47
+|   |   |   |   |   |   |   |   |--- flow_iat_min <= 41867898.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- flow_iat_min >  41867898.00
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |--- fwd_header_size_tot >  12.00
+|   |   |   |   |--- fwd_last_window_size <= 44405.00
+|   |   |   |   |   |--- flow_FIN_flag_count <= 0.50
+|   |   |   |   |   |   |--- bwd_pkts_per_sec <= 10878.47
+|   |   |   |   |   |   |   |--- bwd_header_size_min <= 34.00
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_tot <= 4.00
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_tot >  4.00
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- bwd_header_size_min >  34.00
+|   |   |   |   |   |   |   |   |--- fwd_pkts_per_sec <= 484.28
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- fwd_pkts_per_sec >  484.28
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |--- bwd_pkts_per_sec >  10878.47
+|   |   |   |   |   |   |   |--- class: NMAP_OS_DETECTION
+|   |   |   |   |   |--- flow_FIN_flag_count >  0.50
+|   |   |   |   |   |   |--- fwd_header_size_tot <= 26.00
+|   |   |   |   |   |   |   |--- down_up_ratio <= 0.50
+|   |   |   |   |   |   |   |   |--- id_resp_p <= 51.00
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_FIN_SCAN
+|   |   |   |   |   |   |   |   |--- id_resp_p >  51.00
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_XMAS_TREE_SCAN
+|   |   |   |   |   |   |   |--- down_up_ratio >  0.50
+|   |   |   |   |   |   |   |   |--- flow_iat_min <= 915.41
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_XMAS_TREE_SCAN
+|   |   |   |   |   |   |   |   |--- flow_iat_min >  915.41
+|   |   |   |   |   |   |   |   |   |--- class: MQTT_Publish
+|   |   |   |   |   |   |--- fwd_header_size_tot >  26.00
+|   |   |   |   |   |   |   |--- fwd_iat_tot <= 6610.04
+|   |   |   |   |   |   |   |   |--- class: MQTT_Publish
+|   |   |   |   |   |   |   |--- fwd_iat_tot >  6610.04
+|   |   |   |   |   |   |   |   |--- payload_bytes_per_second <= 3435.88
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- payload_bytes_per_second >  3435.88
+|   |   |   |   |   |   |   |   |   |--- class: MQTT_Publish
+|   |   |   |   |--- fwd_last_window_size >  44405.00
+|   |   |   |   |   |--- bwd_pkts_per_sec <= 12500.37
+|   |   |   |   |   |   |--- bwd_header_size_max <= 22.00
+|   |   |   |   |   |   |   |--- active_min <= 3069897.88
+|   |   |   |   |   |   |   |   |--- fwd_init_window_size <= 64887.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- fwd_init_window_size >  64887.50
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |--- active_min >  3069897.88
+|   |   |   |   |   |   |   |   |--- fwd_iat_std <= 735859.44
+|   |   |   |   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |   |   |   |--- fwd_iat_std >  735859.44
+|   |   |   |   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |   |--- bwd_header_size_max >  22.00
+|   |   |   |   |   |   |   |--- fwd_subflow_pkts <= 1.38
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_subflow_pkts >  1.38
+|   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |--- bwd_pkts_per_sec >  12500.37
+|   |   |   |   |   |   |--- class: NMAP_TCP_scan
+|   |   |--- service >  4.50
+|   |   |   |--- bwd_bulk_rate <= 83662.14
+|   |   |   |   |--- class: MQTT_Publish
+|   |   |   |--- bwd_bulk_rate >  83662.14
+|   |   |   |   |--- active_avg <= 3183209.44
+|   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |--- active_avg >  3183209.44
+|   |   |   |   |   |--- class: Thing_Speak
+|   |--- fwd_pkts_payload_avg >  11.05
+|   |   |--- active_tot <= 15791.65
+|   |   |   |--- fwd_pkts_payload_min <= 40.50
+|   |   |   |   |--- fwd_pkts_payload_std <= 57.89
+|   |   |   |   |   |--- flow_pkts_payload_min <= 39.50
+|   |   |   |   |   |   |--- fwd_subflow_pkts <= 6.00
+|   |   |   |   |   |   |   |--- flow_pkts_payload_std <= 65.76
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_avg <= 28.50
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_avg >  28.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- flow_pkts_payload_std >  65.76
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_min <= 31.50
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_min >  31.50
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |--- fwd_subflow_pkts >  6.00
+|   |   |   |   |   |   |   |--- payload_bytes_per_second <= 415607.62
+|   |   |   |   |   |   |   |   |--- flow_iat_max <= 321.51
+|   |   |   |   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |   |   |   |--- flow_iat_max >  321.51
+|   |   |   |   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |   |   |--- payload_bytes_per_second >  415607.62
+|   |   |   |   |   |   |   |   |--- id_orig_p <= 51501.00
+|   |   |   |   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |   |   |   |--- id_orig_p >  51501.00
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |--- flow_pkts_payload_min >  39.50
+|   |   |   |   |   |   |--- active_max <= 80.47
+|   |   |   |   |   |   |   |--- id_resp_p <= 19060.50
+|   |   |   |   |   |   |   |   |--- id_orig_p <= 62498.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- id_orig_p >  62498.00
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |   |--- id_resp_p >  19060.50
+|   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |--- active_max >  80.47
+|   |   |   |   |   |   |   |--- fwd_data_pkts_tot <= 1.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_data_pkts_tot >  1.50
+|   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |--- fwd_pkts_payload_std >  57.89
+|   |   |   |   |   |--- fwd_last_window_size <= 501.50
+|   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |--- fwd_last_window_size >  501.50
+|   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |--- fwd_pkts_payload_min >  40.50
+|   |   |   |   |--- fwd_pkts_payload_avg <= 65.50
+|   |   |   |   |   |--- service <= 1.00
+|   |   |   |   |   |   |--- fwd_pkts_payload_max <= 49.00
+|   |   |   |   |   |   |   |--- proto <= 1.00
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- proto >  1.00
+|   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |--- fwd_pkts_payload_max >  49.00
+|   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |--- service >  1.00
+|   |   |   |   |   |   |--- id_orig_p <= 8849.00
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_max <= 53.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_max >  53.50
+|   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |--- id_orig_p >  8849.00
+|   |   |   |   |   |   |   |--- flow_iat_tot <= 1051.55
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_max <= 57.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_max >  57.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- flow_iat_tot >  1051.55
+|   |   |   |   |   |   |   |   |--- bwd_pkts_tot <= 1.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- bwd_pkts_tot >  1.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |--- fwd_pkts_payload_avg >  65.50
+|   |   |   |   |   |--- fwd_pkts_payload_tot <= 112.50
+|   |   |   |   |   |   |--- payload_bytes_per_second <= 65299.54
+|   |   |   |   |   |   |   |--- proto <= 1.00
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- proto >  1.00
+|   |   |   |   |   |   |   |   |--- id_resp_p <= 3626.50
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |   |   |--- id_resp_p >  3626.50
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |--- payload_bytes_per_second >  65299.54
+|   |   |   |   |   |   |   |--- bwd_pkts_payload_avg <= 121.00
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- bwd_pkts_payload_avg >  121.00
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_avg <= 119.50
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_avg >  119.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |--- fwd_pkts_payload_tot >  112.50
+|   |   |   |   |   |   |--- fwd_pkts_payload_max <= 77.00
+|   |   |   |   |   |   |   |--- fwd_iat_avg <= 625.71
+|   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- fwd_iat_avg >  625.71
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |--- fwd_pkts_payload_max >  77.00
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_avg <= 104.00
+|   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_avg >  104.00
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_max <= 112.00
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_max >  112.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |--- active_tot >  15791.65
+|   |   |   |--- flow_iat_min <= 18.48
+|   |   |   |   |--- fwd_iat_std <= 6391251.75
+|   |   |   |   |   |--- active_std <= 103769777.00
+|   |   |   |   |   |   |--- id_resp_p <= 37.50
+|   |   |   |   |   |   |   |--- class: Metasploit_Brute_Force_SSH
+|   |   |   |   |   |   |--- id_resp_p >  37.50
+|   |   |   |   |   |   |   |--- fwd_init_window_size <= 64887.50
+|   |   |   |   |   |   |   |   |--- bwd_subflow_bytes <= 12.33
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- bwd_subflow_bytes >  12.33
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- fwd_init_window_size >  64887.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |--- active_std >  103769777.00
+|   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |--- fwd_iat_std >  6391251.75
+|   |   |   |   |   |--- idle_max <= 20902356.00
+|   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |--- idle_max >  20902356.00
+|   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |--- flow_iat_min >  18.48
+|   |   |   |   |--- flow_pkts_payload_min <= 36.50
+|   |   |   |   |   |--- fwd_pkts_payload_std <= 209.13
+|   |   |   |   |   |   |--- fwd_iat_max <= 2657435.50
+|   |   |   |   |   |   |   |--- fwd_last_window_size <= 4238.00
+|   |   |   |   |   |   |   |   |--- fwd_subflow_bytes <= 31.50
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- fwd_subflow_bytes >  31.50
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_last_window_size >  4238.00
+|   |   |   |   |   |   |   |   |--- fwd_last_window_size <= 6286.00
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- fwd_last_window_size >  6286.00
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |--- fwd_iat_max >  2657435.50
+|   |   |   |   |   |   |   |--- bwd_subflow_bytes <= 529.67
+|   |   |   |   |   |   |   |   |--- bwd_header_size_max <= 28.00
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- bwd_header_size_max >  28.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- bwd_subflow_bytes >  529.67
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |--- fwd_pkts_payload_std >  209.13
+|   |   |   |   |   |   |--- bwd_pkts_payload_min <= 26.50
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_tot <= 1369.00
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_max <= 679.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_max >  679.00
+|   |   |   |   |   |   |   |   |   |--- class: Metasploit_Brute_Force_SSH
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_tot >  1369.00
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_std <= 231.93
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_std >  231.93
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |--- bwd_pkts_payload_min >  26.50
+|   |   |   |   |   |   |   |--- bwd_pkts_payload_avg <= 1025.25
+|   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- bwd_pkts_payload_avg >  1025.25
+|   |   |   |   |   |   |   |   |--- bwd_iat_min <= 29.68
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- bwd_iat_min >  29.68
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |--- flow_pkts_payload_min >  36.50
+|   |   |   |   |   |--- bwd_header_size_tot <= 12.00
+|   |   |   |   |   |   |--- active_min <= 56820.87
+|   |   |   |   |   |   |   |--- bwd_pkts_payload_avg <= 58.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- bwd_pkts_payload_avg >  58.50
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_tot <= 105.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- flow_pkts_payload_tot >  105.00
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |--- active_min >  56820.87
+|   |   |   |   |   |   |   |--- fwd_iat_min <= 948050.00
+|   |   |   |   |   |   |   |   |--- flow_duration <= 0.24
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- flow_duration >  0.24
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_iat_min >  948050.00
+|   |   |   |   |   |   |   |   |--- flow_iat_tot <= 13103829.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- flow_iat_tot >  13103829.00
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |--- bwd_header_size_tot >  12.00
+|   |   |   |   |   |   |--- fwd_iat_tot <= 778.91
+|   |   |   |   |   |   |   |--- flow_pkts_per_sec <= 90.42
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_avg <= 39.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_avg >  39.50
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |--- flow_pkts_per_sec >  90.42
+|   |   |   |   |   |   |   |   |--- bwd_pkts_payload_tot <= 151.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |   |   |--- bwd_pkts_payload_tot >  151.00
+|   |   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |   |--- fwd_iat_tot >  778.91
+|   |   |   |   |   |   |   |--- fwd_data_pkts_tot <= 3.50
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_data_pkts_tot >  3.50
+|   |   |   |   |   |   |   |   |--- class: ARP_poisioning
+|--- fwd_pkts_payload_min >  119.50
+|   |--- fwd_pkts_payload_min <= 122.50
+|   |   |--- class: DOS_SYN_Hping
+|   |--- fwd_pkts_payload_min >  122.50
+|   |   |--- flow_duration <= 83.92
+|   |   |   |--- service <= 1.50
+|   |   |   |   |--- id_orig_p <= 50143.50
+|   |   |   |   |   |--- flow_pkts_payload_std <= 4.04
+|   |   |   |   |   |   |--- flow_pkts_payload_avg <= 294.00
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_max <= 263.00
+|   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_max >  263.00
+|   |   |   |   |   |   |   |   |--- flow_duration <= 41.35
+|   |   |   |   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |   |   |   |   |--- flow_duration >  41.35
+|   |   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |--- flow_pkts_payload_avg >  294.00
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_min <= 307.00
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- fwd_pkts_payload_min >  307.00
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |--- flow_pkts_payload_std >  4.04
+|   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |--- id_orig_p >  50143.50
+|   |   |   |   |   |--- flow_pkts_payload_min <= 168.50
+|   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |--- flow_pkts_payload_min >  168.50
+|   |   |   |   |   |   |--- fwd_pkts_payload_tot <= 519.00
+|   |   |   |   |   |   |   |--- fwd_iat_std <= 267529.22
+|   |   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |   |   |--- fwd_iat_std >  267529.22
+|   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |--- fwd_pkts_payload_tot >  519.00
+|   |   |   |   |   |   |   |--- idle_std <= 86881.35
+|   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |   |   |   |   |--- idle_std >  86881.35
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_max <= 627.50
+|   |   |   |   |   |   |   |   |   |--- class: Wipro_bulb
+|   |   |   |   |   |   |   |   |--- fwd_pkts_payload_max >  627.50
+|   |   |   |   |   |   |   |   |   |--- class: Thing_Speak
+|   |   |   |--- service >  1.50
+|   |   |   |   |--- fwd_subflow_bytes <= 141.00
+|   |   |   |   |   |--- active_avg <= 4022701.88
+|   |   |   |   |   |   |--- flow_iat_avg <= 1005498.50
+|   |   |   |   |   |   |   |--- class: Metasploit_Brute_Force_SSH
+|   |   |   |   |   |   |--- flow_iat_avg >  1005498.50
+|   |   |   |   |   |   |   |--- class: NMAP_UDP_SCAN
+|   |   |   |   |   |--- active_avg >  4022701.88
+|   |   |   |   |   |   |--- class: DDOS_Slowloris
+|   |   |   |   |--- fwd_subflow_bytes >  141.00
+|   |   |   |   |   |--- flow_iat_std <= 3321042.75
+|   |   |   |   |   |   |--- class: ARP_poisioning
+|   |   |   |   |   |--- flow_iat_std >  3321042.75
+|   |   |   |   |   |   |--- class: Metasploit_Brute_Force_SSH
+|   |   |--- flow_duration >  83.92
+|   |   |   |--- fwd_pkts_tot <= 14.50
+|   |   |   |   |--- class: ARP_poisioning
+|   |   |   |--- fwd_pkts_tot >  14.50
+|   |   |   |   |--- class: Wipro_bulb
