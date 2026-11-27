@@ -1,0 +1,1719 @@
+[
+    [
+        2,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "bwd_iat.max": "medium",
+                        "proto": "medium",
+                        "flow_pkts_payload.tot": "high"
+                    },
+                    "id.resp_p is medium. service is unknown. bwd_iat.max is medium. proto is medium. flow_pkts_payload.tot is high. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is unknown. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "active.avg": "medium",
+                        "proto": "medium",
+                        "fwd_pkts_payload.max": "medium",
+                        "fwd_header_size_max": "low"
+                    },
+                    "id.resp_p is medium. service is unknown. active.avg is medium. proto is medium. fwd_pkts_payload.max is medium. id.resp_p is medium. id.resp_p is medium. fwd_header_size_max is low.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is unknown. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        81,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        88,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "unknown"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is unknown. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "unknown"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is unknown. id.resp_p is high.",
+                    "Normal",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is high. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is low. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        101,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "unknown",
+                        "proto": "medium",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is unknown. proto is medium. flow_pkts_payload.tot is low. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "unknown"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is unknown.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "active.avg": "low",
+                        "proto": "medium",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is high. service is low. active.avg is low. proto is medium. fwd_pkts_payload.max is low. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        124,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown",
+                        "fwd_iat.min": "high",
+                        "fwd_subflow_pkts": "high",
+                        "idle.std": "low",
+                        "active.min": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is medium. fwd_init_window_size is unknown. fwd_iat.min is high. fwd_subflow_pkts is high. idle.std is low. active.min is high.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is medium. fwd_init_window_size is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown",
+                        "fwd_iat.min": "high",
+                        "flow_pkts_payload.std": "high",
+                        "bwd_iat.max": "medium",
+                        "active.avg": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is medium. fwd_init_window_size is unknown. fwd_iat.min is high. flow_pkts_payload.std is high. bwd_iat.max is medium. active.avg is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is medium. fwd_init_window_size is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        126,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is unknown. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium",
+                        "flow_duration": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is unknown. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is unknown. flow_duration is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "unknown",
+                        "flow_pkts_payload.min": "high",
+                        "bwd_pkts_payload.tot": "high"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is unknown. flow_pkts_payload.min is high. bwd_pkts_payload.tot is high.",
+                    "Normal",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is unknown. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium",
+                        "flow_pkts_payload.std": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is unknown. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is unknown. flow_pkts_payload.std is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "unknown",
+                        "flow_pkts_payload.min": "high",
+                        "bwd_data_pkts_tot": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is unknown. flow_pkts_payload.min is high. bwd_data_pkts_tot is medium.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        136,
+        "Normal",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "fwd_subflow_bytes": "low"
+                    },
+                    "id.resp_p is unknown. fwd_subflow_bytes is low.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_pkts_payload.tot": "medium"
+                    },
+                    "id.resp_p is unknown. service is high. flow_iat.min is high. flow_pkts_payload.min is low. bwd_pkts_payload.tot is medium.",
+                    "Normal",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "flow_SYN_flag_count": "high"
+                    },
+                    "id.resp_p is unknown. flow_SYN_flag_count is high.",
+                    "DoS",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_data_pkts_tot": "high"
+                    },
+                    "id.resp_p is unknown. service is high. flow_iat.min is high. flow_pkts_payload.min is low. bwd_data_pkts_tot is high.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        145,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        153,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is unknown. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is unknown. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is high. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "unknown"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        161,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        171,
+        "Normal",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "unknown",
+                        "bwd_pkts_payload.tot": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is high. flow_pkts_payload.min is unknown. bwd_pkts_payload.tot is medium.",
+                    "Normal",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "unknown",
+                        "payload_bytes_per_second": "medium",
+                        "flow_iat.std": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is high. flow_pkts_payload.min is unknown. payload_bytes_per_second is medium. flow_iat.std is high.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "unknown",
+                        "bwd_data_pkts_tot": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is high. flow_pkts_payload.min is unknown. bwd_data_pkts_tot is high.",
+                    "Normal",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "unknown",
+                        "payload_bytes_per_second": "medium",
+                        "flow_iat.std": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is high. flow_pkts_payload.min is unknown. payload_bytes_per_second is medium. flow_iat.std is high.",
+                    "ARP",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        172,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "unknown"
+                    },
+                    "id.resp_p is high. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is unknown. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "unknown",
+                        "id.orig_p": "high"
+                    },
+                    "id.resp_p is high. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is unknown. id.orig_p is high.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        174,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low",
+                        "fwd_init_window_size": "medium"
+                    },
+                    "id.resp_p is medium. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is medium. id.resp_p is medium. fwd_init_window_size is medium.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "unknown",
+                        "fwd_header_size_max": "medium"
+                    },
+                    "id.resp_p is medium. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is unknown. id.resp_p is medium. id.resp_p is medium. fwd_header_size_max is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "unknown",
+                        "id.orig_p": "high"
+                    },
+                    "id.resp_p is medium. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is unknown. id.orig_p is high.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        189,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "high",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is medium. id.orig_p is high. flow_pkts_payload.avg is high. id.orig_p is high. down_up_ratio is medium. flow_iat.min is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "high",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium",
+                        "flow_duration": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is medium. id.orig_p is high. flow_pkts_payload.avg is high. id.orig_p is high. down_up_ratio is medium. flow_iat.min is unknown. flow_duration is high.",
+                    "Normal",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_pkts_payload.tot": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. flow_pkts_payload.min is low. bwd_pkts_payload.tot is high.",
+                    "Normal",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "high",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is medium. id.orig_p is high. flow_pkts_payload.avg is high. id.orig_p is high. down_up_ratio is medium. flow_iat.min is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "high",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium",
+                        "flow_pkts_payload.std": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is medium. id.orig_p is high. flow_pkts_payload.avg is high. id.orig_p is high. down_up_ratio is medium. flow_iat.min is unknown. flow_pkts_payload.std is high.",
+                    "Normal",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_data_pkts_tot": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. flow_pkts_payload.min is low. bwd_data_pkts_tot is high.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        237,
+        "Normal",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "high",
+                        "id.orig_p": "low",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is high. id.orig_p is low. flow_pkts_payload.avg is high. id.orig_p is low. down_up_ratio is medium. flow_iat.min is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "high",
+                        "id.orig_p": "low",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium",
+                        "flow_duration": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is high. id.orig_p is low. flow_pkts_payload.avg is high. id.orig_p is low. down_up_ratio is medium. flow_iat.min is unknown. flow_duration is high.",
+                    "Normal",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_pkts_payload.tot": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. flow_pkts_payload.min is low. bwd_pkts_payload.tot is high.",
+                    "Normal",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "high",
+                        "id.orig_p": "low",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is high. id.orig_p is low. flow_pkts_payload.avg is high. id.orig_p is low. down_up_ratio is medium. flow_iat.min is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "high",
+                        "id.orig_p": "low",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium",
+                        "flow_pkts_payload.std": "high"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. fwd_init_window_size is medium. fwd_iat.min is high. id.orig_p is low. flow_pkts_payload.avg is high. id.orig_p is low. down_up_ratio is medium. flow_iat.min is unknown. flow_pkts_payload.std is high.",
+                    "Normal",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "high",
+                        "flow_iat.min": "unknown",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_data_pkts_tot": "medium"
+                    },
+                    "id.resp_p is medium. service is high. flow_iat.min is unknown. flow_pkts_payload.min is low. bwd_data_pkts_tot is medium.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        264,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "fwd_subflow_bytes": "low"
+                    },
+                    "id.resp_p is unknown. fwd_subflow_bytes is low.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low",
+                        "fwd_init_window_size": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is unknown. id.resp_p is unknown. fwd_init_window_size is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is unknown. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is unknown. id.resp_p is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is unknown. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "flow_SYN_flag_count": "low"
+                    },
+                    "id.resp_p is unknown. flow_SYN_flag_count is low.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low",
+                        "fwd_header_size_max": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is low. id.resp_p is unknown. id.resp_p is unknown. fwd_header_size_max is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is unknown. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is low. id.resp_p is unknown. id.resp_p is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is unknown. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is low. id.resp_p is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        283,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "unknown"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "unknown"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "medium"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        299,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        307,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "medium",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is medium. service is low. bwd_iat.max is low. proto is medium. flow_pkts_payload.tot is low. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "active.avg": "low",
+                        "proto": "medium",
+                        "fwd_pkts_payload.max": "unknown"
+                    },
+                    "id.resp_p is medium. service is low. active.avg is low. proto is medium. fwd_pkts_payload.max is unknown. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "active.avg": "low",
+                        "proto": "medium",
+                        "fwd_pkts_payload.max": "unknown",
+                        "id.orig_p": "medium"
+                    },
+                    "id.resp_p is medium. service is low. active.avg is low. proto is medium. fwd_pkts_payload.max is unknown. id.orig_p is medium.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        327,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "unknown",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is unknown. proto is low. flow_pkts_payload.tot is low. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "bwd_iat.max": "unknown"
+                    },
+                    "id.resp_p is high. service is low. bwd_iat.max is unknown.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "high",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is high. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is low. id.resp_p is high.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        334,
+        "Normal",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is unknown. fwd_subflow_bytes is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_pkts_payload.tot": "medium"
+                    },
+                    "id.resp_p is unknown. service is high. flow_iat.min is high. flow_pkts_payload.min is low. bwd_pkts_payload.tot is medium.",
+                    "Normal",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "flow_SYN_flag_count": "high"
+                    },
+                    "id.resp_p is unknown. flow_SYN_flag_count is high.",
+                    "DoS",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "high",
+                        "flow_iat.min": "high",
+                        "flow_pkts_payload.min": "low",
+                        "bwd_data_pkts_tot": "high"
+                    },
+                    "id.resp_p is unknown. service is high. flow_iat.min is high. flow_pkts_payload.min is low. bwd_data_pkts_tot is high.",
+                    "Normal",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        356,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is unknown. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "medium",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is unknown. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is medium. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "flow_SYN_flag_count": "low"
+                    },
+                    "id.resp_p is unknown. flow_SYN_flag_count is low.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "medium",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is unknown. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is medium. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        375,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "unknown"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "unknown"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "medium"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        393,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is unknown. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "medium",
+                        "fwd_init_window_size": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is medium. id.resp_p is unknown. id.resp_p is unknown. fwd_init_window_size is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is medium. id.resp_p is unknown. id.resp_p is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is medium. id.resp_p is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "flow_SYN_flag_count": "medium"
+                    },
+                    "id.resp_p is unknown. flow_SYN_flag_count is medium.",
+                    "DoS",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "medium",
+                        "fwd_header_size_max": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is medium. id.resp_p is unknown. id.resp_p is unknown. fwd_header_size_max is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is medium. id.resp_p is unknown. id.resp_p is unknown.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "unknown",
+                        "service": "low",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "medium"
+                    },
+                    "id.resp_p is unknown. service is low. active.avg is medium. proto is low. fwd_pkts_payload.max is medium. id.resp_p is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        428,
+        "DoS",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "fwd_subflow_bytes": "medium"
+                    },
+                    "id.resp_p is low. fwd_subflow_bytes is medium.",
+                    "DoS",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "low",
+                        "flow_SYN_flag_count": "unknown"
+                    },
+                    "id.resp_p is low. flow_SYN_flag_count is unknown.",
+                    "DoS",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        453,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is medium. service is unknown. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "low",
+                        "id.orig_p": "high",
+                        "flow_pkts_payload.avg": "low",
+                        "idle.min": "low"
+                    },
+                    "id.resp_p is medium. service is unknown. flow_iat.min is medium. fwd_init_window_size is medium. fwd_iat.min is low. id.orig_p is high. flow_pkts_payload.avg is low. idle.min is low.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "active.avg": "medium",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is medium. service is unknown. active.avg is medium. proto is low. fwd_pkts_payload.max is low. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "unknown",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "medium",
+                        "fwd_iat.min": "low",
+                        "id.orig_p": "high",
+                        "flow_pkts_payload.avg": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is medium. service is unknown. flow_iat.min is medium. fwd_init_window_size is medium. fwd_iat.min is low. id.orig_p is high. flow_pkts_payload.avg is low. flow_pkts_payload.tot is low.",
+                    "ARP",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        470,
+        "Reconnaissance",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "bwd_iat.max": "low",
+                        "proto": "low",
+                        "flow_pkts_payload.tot": "low"
+                    },
+                    "id.resp_p is medium. service is low. bwd_iat.max is low. proto is low. flow_pkts_payload.tot is low. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "active.avg": "unknown",
+                        "proto": "low",
+                        "fwd_pkts_payload.max": "low"
+                    },
+                    "id.resp_p is medium. service is low. active.avg is unknown. proto is low. fwd_pkts_payload.max is low. id.resp_p is medium.",
+                    "Reconnaissance",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "low",
+                        "active.avg": "unknown"
+                    },
+                    "id.resp_p is medium. service is low. active.avg is unknown.",
+                    "ARP",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        475,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "unknown",
+                        "fwd_pkts_payload.max": "medium",
+                        "bwd_subflow_bytes": "high",
+                        "fwd_header_size_max": "low"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is unknown. fwd_pkts_payload.max is medium. bwd_subflow_bytes is high. fwd_header_size_max is low.",
+                    "Normal",
+                    85.71
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "unknown",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is unknown. flow_pkts_payload.avg is high. id.orig_p is unknown. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "unknown",
+                        "flow_pkts_payload.avg": "high"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is unknown. flow_pkts_payload.avg is high. id.orig_p is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "unknown",
+                        "fwd_pkts_payload.min": "medium",
+                        "flow_pkts_payload.tot": "high",
+                        "flow_pkts_payload.avg": "high"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is unknown. fwd_pkts_payload.min is medium. flow_pkts_payload.tot is high. flow_pkts_payload.avg is high.",
+                    "Normal",
+                    85.71
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "unknown",
+                        "flow_pkts_payload.avg": "high",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is unknown. flow_pkts_payload.avg is high. id.orig_p is unknown. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "unknown",
+                        "flow_pkts_payload.avg": "high"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is unknown. flow_pkts_payload.avg is high. id.orig_p is unknown.",
+                    "Reconnaissance",
+                    100.0
+                ]
+            ]
+        }
+    ],
+    [
+        482,
+        "ARP",
+        {
+            "first_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "unknown",
+                        "idle.min": "low"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is unknown. idle.min is low.",
+                    "ARP",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "unknown",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is unknown. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ]
+            ],
+            "second_tree": [
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "unknown",
+                        "flow_pkts_payload.tot": "high"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is unknown. flow_pkts_payload.tot is high.",
+                    "DoS",
+                    100.0
+                ],
+                [
+                    {
+                        "id.resp_p": "medium",
+                        "service": "medium",
+                        "flow_iat.min": "medium",
+                        "fwd_init_window_size": "low",
+                        "fwd_iat.min": "medium",
+                        "id.orig_p": "medium",
+                        "flow_pkts_payload.avg": "unknown",
+                        "down_up_ratio": "medium"
+                    },
+                    "id.resp_p is medium. service is medium. flow_iat.min is medium. fwd_init_window_size is low. fwd_iat.min is medium. id.orig_p is medium. flow_pkts_payload.avg is unknown. id.orig_p is medium. down_up_ratio is medium. flow_iat.min is medium.",
+                    "ARP",
+                    100.0
+                ]
+            ]
+        }
+    ]
+]

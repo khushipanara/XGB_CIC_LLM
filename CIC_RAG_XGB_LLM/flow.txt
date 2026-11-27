@@ -1,0 +1,100 @@
+Full steps to run the whole project with RAG (PowerShell)
+
+0. Prerequisites (one-time)
+
+$py = "C:\Users\khush\sem_2\RA-2026\RAG_LLM\CIC_RAG_RF_LLM\venv\Scripts\python.exe"
+Set-Location "C:\Users\khush\sem_2\RA-2026\RAG_LLM\CIC_RAG_RF_LLM\Code_Base"
+& $py -m pip install -r "..\requirements.txt"
+Confirm Code_Base\.env has OPENAI_API_KEY=sk-....
+
+▎ Note: the embedding/FAISS artifacts (rag/corpus_embeddings.jsonl, rag/query_embeddings.jsonl, rag/*.index) aren't in git (too large, ~870MB combined) — you're rebuilding them from scratch below. Everything else (scripts, metadata, prompts, results) is already committed.
+     Unmissing_features\8_categories(decision tree + LLM)\Part2(Prompt formation + GPT_Response + Evaluation)\dt_compare_gpt-3.5-turbo-16k\dt_compare
+---
+Part A — Unmissing_features (5,000 samples, 584 disagreement)
+
+$dtRel = "Unmissing_features\8_categories(decision tree + LLM)\Part2(Prompt formation + GPT_Response + Evaluation)\dt_compare_gpt-3.5-turbo-16k"
+$dt = "$dtRel\dt_compare"
+
+# 1. Build retrieval corpus (10,000 docs: both trees x 5,000 rows)
+& $py "$dt\2.05a-rag_prepare_corpus.py"
+
+# 2. Embed the corpus (OpenAI call, a few cents)
+& $py parallel_request.py "$dt\rag\corpus_requests.jsonl" 
+"$dt\rag\corpus_embeddings.jsonl" --model text-embedding-3-small
+
+# 3. Build FAISS index
+& $py "dt_compare\2.05b-rag_build_index.py"
+
+# 4. Build query embedding requests for the 584 disagreement samples
+& $py "dt_compare\2.05c-rag_prepare_queries.py"
+
+# 5. Embed the queries (OpenAI call)
+& $py parallel_request.py "dt_compare\rag\query_requests.jsonl" "$dt\rag\query_embeddings.jsonl" --model text-embedding-3-small
+
+# 6. Retrieve top-3 similar cases per sample -> matching_predictions_with_rag.json
+& $py "dt_compare\2.05d-rag_retrieve.py"
+
+# 7. Rebuild prompts (these two scripts use paths relative to dt_compare's PARENT dir)
+Set-Location "D:\KP_IDS-LLM\Code_Base\$dtRel"
+& $py "dt_compare\2.1-file_prep.py"
+& $py "dt_compare\2.2-file_prep.py"
+Set-Location "D:\KP_IDS-LLM\Code_Base"
+
+# 8. Run the LLM (OpenAI call, 584+584 gpt-3.5-turbo-16k completions, a few dollars)
+& $py parallel_request.py "$dt\analysis_input_with_prob.jsonl" "$dt\analysis_input_with_prob_results.jsonl" --model gpt-3.5-turbo-16k
+& $py parallel_request.py "$dt\analysis_input_without_prob.jsonl" "$dt\analysis_input_without_prob_results.jsonl" --model gpt-3.5-turbo-16k
+
+# 9. Evaluate + compare against pre-RAG baseline
+& $py "$dt\2.05e-rag_evaluate.py"
+
+---
+Part B — Missing_features, miss1 (5,000 samples, 1,152 disagreement)
+
+$dt = "Missing_features\Part2(Prompt formation + GPT_Response + Evaluation)\dt_compare_missing_features_miss1"
+
+# 1. Build retrieval corpus (~12,300 docs, flattened across both trees' path variants)
+& $py "$dt\2.05a-rag_prepare_corpus.py"
+
+# 2. Embed the corpus (OpenAI call)
+& $py parallel_request.py "$dt\rag\corpus_requests.jsonl" "$dt\rag\corpus_embeddings.jsonl" --model text-embedding-3-small
+
+# 3. Build FAISS index
+& $py "$dt\2.05b-rag_build_index.py"
+
+# 4. Build query embedding requests for the 1,152 disagreement samples
+& $py "$dt\2.05c-rag_prepare_queries.py"
+
+# 5. Embed the queries (OpenAI call)
+& $py parallel_request.py "$dt\rag\query_requests.jsonl" "$dt\rag\query_embeddings.jsonl" --model text-embedding-3-small
+
+# 6. Retrieve top-3 similar cases -> rag\retrieved_by_row.json
+& $py "$dt\2.05d-rag_retrieve.py"
+
+# 7. Rebuild the prompt (relative paths, run from Part2's parent dir)
+Set-Location "D:\KP_IDS-LLM\Code_Base\Missing_features\Part2(Prompt formation + GPT_Response + Evaluation)"
+& $py "dt_compare_missing_features_miss1\2.0-file_prep.py"
+
+# 8. Run the LLM (OpenAI call, 1,152 gpt-3.5-turbo-16k completions, a few dollars)
+Set-Location "D:\KP_IDS-LLM\Code_Base"
+& $py parallel_request.py "$dt\output\analysis_input.jsonl" "$dt\output\analysis_input_results.jsonl" --model gpt-3.5-turbo-16k
+
+# 9. Parse + merge + evaluate (run from Part2's parent dir again)
+Set-Location "D:\KP_IDS-LLM\Code_Base\Missing_features\Part2(Prompt formation + GPT_Response + Evaluation)"
+& $py "dt_compare_missing_features_miss1\2.1-file_integration.py"
+& $py "dt_compare_missing_features_miss1\2.2-file_integration.py"
+& $py "dt_compare_missing_features_miss1\3.0-evaluation.py"
+Set-Location "D:\KP_IDS-LLM\Code_Base"
+
+---
+(Optional) Part1 — retrain the decision trees / RandomForest
+
+Not required for the RAG pipeline above (it reuses the already-extracted paths). Only run this if you want fresh accuracy numbers for the RandomForest swap:
+
+Set-Location "D:\KP_IDS-LLM\Code_Base\Unmissing_features\8_categories(decision tree + LLM)\Part1(Decision trees training + Path Extraction+Serialization)"
+& $py script\dt_17.py
+& $py script\dt_2.py
+Set-Location "D:\KP_IDS-LLM\Code_Base\Missing_features\Part1(Decision trees training + Path Extraction+Serialization)"
+& $py script\dt_17.py
+& $py script\dt_2.py
+Set-Location "D:\KP_IDS-LLM\Code_Base"
+Reminder: this only prints RandomForest's own accuracy/F1 — it doesn't feed into steps A/B above, since find_paths_*.ipynb/path_search_revised_*.py use a frozen snapshot of the original decision tree, not a live call to dt_clf.

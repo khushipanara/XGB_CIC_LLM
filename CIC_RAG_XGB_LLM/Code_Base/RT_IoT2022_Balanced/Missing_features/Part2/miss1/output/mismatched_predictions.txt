@@ -1,0 +1,19 @@
+List of mismatched predictions and actual labels:
+Row 24: Prediction = ARP, Actual Label = Normal
+Row 69: Prediction = ARP, Actual Label = Normal
+Row 136: Prediction = DoS, Actual Label = Normal
+Row 171: Prediction = ARP, Actual Label = Normal
+Row 189: Prediction = Normal, Actual Label = ARP
+Row 237: Prediction = ARP, Actual Label = Normal
+Row 251: Prediction = Normal, Actual Label = ARP
+Row 282: Prediction = ARP, Actual Label = Normal
+Row 334: Prediction = DoS, Actual Label = Normal
+Row 377: Prediction = Reconnaissance, Actual Label = Normal
+Row 393: Prediction = Reconnaissance, Actual Label = DoS
+Row 400: Prediction = ARP, Actual Label = DoS
+Row 453: Prediction = ARP, Actual Label = Reconnaissance
+Row 466: Prediction = ARP, Actual Label = Normal
+Row 473: Prediction = ARP, Actual Label = Normal
+Row 475: Prediction = Reconnaissance, Actual Label = ARP
+Row 476: Prediction = Normal, Actual Label = ARP
+Row 488: Prediction = Reconnaissance, Actual Label = DoS
